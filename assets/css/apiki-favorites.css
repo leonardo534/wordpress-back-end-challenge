@@ -1,0 +1,39 @@
+.apiki-favorites-wrapper {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.apiki-favorites-toggle {
+  border: 1px solid #1d2327;
+  background: #fff;
+  color: #1d2327;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.apiki-favorites-toggle.is-favorited {
+  background: #1d2327;
+  color: #fff;
+}
+
+.apiki-favorites-toggle:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.apiki-favorites-feedback {
+  font-size: 0.9rem;
+  color: #b32d2e;
+}
+
+.apiki-favorites-list-wrapper {
+  margin-top: 1rem;
+}
+
+.apiki-favorites-list {
+  margin: 0;
+  padding-left: 1rem;
+}
